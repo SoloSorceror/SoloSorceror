@@ -15,7 +15,7 @@ I mostly build **backend systems in Java / Spring Boot** and practice **DSA in C
 | :--- | :--- | :--- |
 | [**HighConcurrencyBookingSystem**](https://github.com/SoloSorceror/HighConcurrencyBookingSystem) | Ticket and seat booking backend: atomic Redis Lua seat holds, MySQL compare-and-set confirmation, transactional outbox to Kafka, k6 load tests, Testcontainers integration tests | Java 21, Spring Boot, MySQL, Redis, Kafka, React |
 | [**SearchEngineSpring**](https://github.com/SoloSorceror/SearchEngineSpring) | Full-text search engine written from scratch: inverted index, BM25 ranking, Trie autocomplete, L1 LRU + Redis L2 cache, two replicas kept in sync with Redis Pub/Sub behind Nginx | Java 25, Spring Boot, PostgreSQL, Redis, Nginx, React |
-| [**SearchEngine**](https://github.com/SoloSorceror/SearchEngine) | My first version of the search engine, in C++ (TF-IDF, Trie, LRU cache), later rewritten in Java | C++, Node.js, React |
+| [**QueryAI**](https://github.com/SoloSorceror/QueryAI) | natural language to SQL| Typescript, Express, React |
 | [**Leetcode-Solutions**](https://github.com/SoloSorceror/Leetcode-Solutions) | My LeetCode solutions | C++ |
 
 Other work: [Cliply](https://github.com/SoloSorceror/Cliply) (URL shortener), [MiniDiscord](https://github.com/SoloSorceror/MiniDiscord) (real-time chat with Socket.io), [QueryAI](https://github.com/SoloSorceror/QueryAI) (natural language to SQL).
